@@ -2,7 +2,7 @@ version: "3.8"
 
 services:
   fastapi-app:
-    image: ghcr.io/riccardoalv/vanda:${GIT_COMMIT_HASH}
+    image: ghcr.io/unir-dacc/vanda:${GIT_COMMIT_HASH}
     env_file: ".env"
     ports:
       - target: 8000

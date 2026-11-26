@@ -19,3 +19,8 @@ Makefile
 .pre-commit.yaml
 README.md
 shell.nix
+
+# Dados do pipeline (não usados pela API)
+download/*.sqlite
+processing/*.sqlite
+processing/*.json
